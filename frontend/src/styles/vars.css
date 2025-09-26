@@ -1,0 +1,9 @@
+:root {
+  --background-color-white: #FFFFFF;
+  --background-color-gray-light: #F6F6F6;
+  --text-color-black: #2F2F35;
+  --background-color-black: #2F2F35;
+  --text-color-gray: #9191A7;
+  --text-color-white: #FFFFFF;
+  --animation-fast: 0.2s linear;
+}
