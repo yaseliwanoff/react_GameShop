@@ -1,0 +1,65 @@
+.hero__block {
+  position: relative;
+  padding: 70px 45px;
+  margin-top: 30px;
+  border-radius: 40px;
+  width: 100%;
+  max-width: 100%;
+  min-height: 436px;
+  max-height: 500px;
+  background: 
+    linear-gradient(
+      to bottom, 
+      transparent 0%, 
+      rgba(0, 0, 0, 0.7) 100%
+    ),
+    url("../../../../../assets/images/jpg/bg_image_1.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@supports ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+  .resale {
+    backdrop-filter: blur(10px);
+    position: absolute;
+    z-index: 1;
+    color: white;
+    font-size: 14px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background-color: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    letter-spacing: 2%;
+  }
+}
+
+.hero__block--title {
+  margin-top: 40px;
+  max-width: 520px;
+  font-weight: 700;
+  font-size: 65px;
+  line-height: 110%;
+  letter-spacing: -4%;
+  color: white;
+}
+
+.description p {
+  margin-top: 10px;
+  max-width: 260px;
+  line-height: 135%;
+  font-size: 16px;
+  letter-spacing: -2%;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.start__buy--btn {
+  margin-top: 15px;
+  z-index: 20;
+  cursor: pointer;
+  padding: 15px 20px;
+  border-radius: 10px;
+  background-color: var(--background-color-white);
+  color: var(--text-color-black);
+}

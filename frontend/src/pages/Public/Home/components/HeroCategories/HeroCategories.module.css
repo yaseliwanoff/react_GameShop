@@ -1,0 +1,9 @@
+.categories__title {
+  font-size: 42px;
+  line-height: 110%;
+  letter-spacing: -4%;
+  color: var(--text-color-black);
+  max-width: 343px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
