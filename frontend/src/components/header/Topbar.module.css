@@ -1,0 +1,43 @@
+.topbar__background {
+  background-color: var(--background-color-gray-light);
+  max-height: 44px;
+  color: var(--text-color-black);
+}
+
+.topbar__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar__list {
+  display: flex;
+  gap: 25px;
+}
+
+.topbar__item {
+  padding-block: 11px;
+}
+
+.topbar__link {
+  transition: var(--animation-fast);
+}
+
+.topbar__link:hover {
+  opacity: 0.7;
+}
+
+.phone__number {
+  transition: var(--animation-fast);
+}
+
+.phone__number:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .topbar__background {
+    display: none;
+    visibility: hidden;
+  }
+}
