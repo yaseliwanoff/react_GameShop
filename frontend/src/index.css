@@ -1,0 +1,33 @@
+@import url("./styles/fonts.css");
+@import url("./styles/vars.css");
+
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  a {
+    color: var(--text-color-black);
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1170px;
+  overflow: hidden;
+  padding-inline: 20px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+h1, h2, h3, h4, h5, h6, span, article {
+  color: var(--text-color-black);
+}
+
+p {
+  color: var(--text-color-gray);
+}
